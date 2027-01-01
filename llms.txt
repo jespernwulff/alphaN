@@ -150,12 +150,17 @@ code.](https://crossvalidated.shinyapps.io/alphaN/)
 
 ## Citation
 
-If you use `alphaN`, please cite the paper it accompanies.
+If you use `alphaN`, in R or in Stata, please cite the article that
+describes it.
 
-Wulff, J. N., & Taylor, L. (2024). How and why alpha should depend on
-sample size: A Bayesian-frequentist compromise for significance testing.
-*Strategic Organization*, 22(3), 550–581.
-<https://doi.org/10.1177/14761270231214429>
+Wulff, J. N., & Taylor, L. (2026). alphaN: Calibrating significance
+levels to Bayes factors for regression models in R. *The R Journal*,
+18(4), 427–445. <https://doi.org/10.32614/RJ-2026-068>
+
+The method is developed in Wulff, J. N., & Taylor, L. (2024). How and
+why alpha should depend on sample size: A Bayesian-frequentist
+compromise for significance testing. *Strategic Organization*, 22(3),
+550–581. <https://doi.org/10.1177/14761270231214429>
 
 For the effect-size and moment calibrations, please also cite Klauer, K.
 C., Meyer-Grant, C. G., & Kellen, D. (2025). On Bayes factors for
