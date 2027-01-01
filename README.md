@@ -20,9 +20,12 @@ dependent Bayes factors. `JAB_plot` plots the Bayes factor as a function
 of the $p$-value, and `alphaN_plot` plots the alpha level as a function
 of sample size for a given Bayes factor.
 
-Calculations are based on [Wulff & Taylor
-(2024)](https://doi.org/10.1177/14761270231214429). If you enjoy the
-package, please consider citing the paper (see `citation("alphaN")`).
+The package is described in [Wulff & Taylor
+(2026)](https://doi.org/10.32614/RJ-2026-068), published in The R
+Journal, and the calculations are based on [Wulff & Taylor
+(2024)](https://doi.org/10.1177/14761270231214429). If you use the
+package, please cite the R Journal article (see [Citation](#citation)
+below).
 
 As of version 0.2.0, `alphaN()` can also calibrate the alpha level to
 the effect-size and moment Bayes factors of [Klauer, Meyer-Grant &
@@ -283,3 +286,13 @@ JAB_plot(n = 1000, BF = 3)
 ```
 
 <img src="man/figures/README-JAB-plot-1.png" alt="" width="100%" />
+
+## Citation
+
+If you use `alphaN`, please cite the article that describes the package:
+
+Wulff, J. N., & Taylor, L. (2026). alphaN: Calibrating significance levels to Bayes factors for regression models in R. *The R Journal*, 18(4), 427–445. <https://doi.org/10.32614/RJ-2026-068>
+
+The method is developed in Wulff, J. N., & Taylor, L. (2024). How and why alpha should depend on sample size: A Bayesian-frequentist compromise for significance testing. *Strategic Organization*, 22(3), 550–581. <https://doi.org/10.1177/14761270231214429>
+
+For the effect-size and moment calibrations, please also cite Klauer, K. C., Meyer-Grant, C. G., & Kellen, D. (2025). On Bayes factors for hypothesis tests. *Psychonomic Bulletin & Review*, 32, 1070–1094. <https://doi.org/10.3758/s13423-024-02612-2>

@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use alphaN, please cite the article in The R Journal."
+title: "alphaN: Set Alpha Based on Sample Size Using Bayes Factors"
+type: software
+authors:
+  - family-names: Wulff
+    given-names: Jesper N.
+    orcid: "https://orcid.org/0000-0002-7976-0939"
+  - family-names: Taylor
+    given-names: Luke
+license: MIT
+repository-code: "https://github.com/jespernwulff/alphaN"
+url: "https://jespernwulff.github.io/alphaN/"
+preferred-citation:
+  type: article
+  title: "alphaN: Calibrating Significance Levels to Bayes Factors for Regression Models in R"
+  authors:
+    - family-names: Wulff
+      given-names: Jesper N.
+      orcid: "https://orcid.org/0000-0002-7976-0939"
+    - family-names: Taylor
+      given-names: Luke
+  journal: "The R Journal"
+  year: 2026
+  volume: 18
+  issue: 4
+  start: 427
+  end: 445
+  issn: "2073-4859"
+  doi: "10.32614/RJ-2026-068"
+  url: "https://journal.r-project.org/articles/RJ-2026-068/"
+references:
+  - type: article
+    title: "How and why alpha should depend on sample size: A Bayesian-frequentist compromise for significance testing"
+    authors:
+      - family-names: Wulff
+        given-names: Jesper N.
+      - family-names: Taylor
+        given-names: Luke
+    journal: "Strategic Organization"
+    year: 2024
+    volume: 22
+    issue: 3
+    start: 550
+    end: 581
+    doi: "10.1177/14761270231214429"
