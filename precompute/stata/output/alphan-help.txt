@@ -331,6 +331,18 @@
               sample size: A Bayesian-frequentist compromise for significance
               testing. Strategic Organization 22: 550-581.
       
+          Wulff, J. N., and L. Taylor. 2026. alphaN: Calibrating significance levels
+              to Bayes factors for regression models in R. The R Journal 18(4):
+              427-445. https://doi.org/10.32614/RJ-2026-068
+      
+      
+      Citation
+      
+          If you use alphan, please cite Wulff and Taylor (2026), the article that
+          describes alphaN. The method is developed in Wulff and Taylor (2024). For
+          the effect-size and moment calibrations, please also cite Klauer,
+          Meyer-Grant, and Kellen (2025).
+      
       
       Authors
       
